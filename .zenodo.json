@@ -1,0 +1,31 @@
+{
+  "title": "TinyJAMBU (128/192/256) and Grain-128AEADv2 Zero-NOT Boolean Circuits",
+  "upload_type": "software",
+  "description": "Twenty verified zero-NOT {AND, XOR, XNOR} Boolean straight-line programs for the NIST LWC Round 3 Finalists TinyJAMBU (128/192/256 v2 permutations and initializations, plus v1 init) and Grain-128AEADv2 (complete 512-clock initialization and 32/128-clock NORMAL blocks). On TinyJAMBU-128 v1 initialization, total gates drop from 11,696 (1,156 INV, GD=277) in Mandal's UNB NIST-LWC CBMC-GC circuit to 10,599 (0 NOT, GD=120) or GD=104 (2.66x shallower) at AD=50. On Grain-128AEADv2 512-clock initialization, power-of-2 NFSR quadratic factorization and factored h(x) reduce multiplicative complexity from 10,240 direct AND gates to 7,642 AND gates (-25.4%) with 0 NOT gates, AD=32, and GD=67 (min_gd) / GD=74 (min_gate).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "TinyJAMBU",
+    "Grain-128AEADv2",
+    "NIST LWC",
+    "Boolean circuits",
+    "zero-NOT",
+    "multiplicative complexity",
+    "AND depth",
+    "MPC"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/tinyjambu-grain128aead-boolean-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

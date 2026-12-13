@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "TinyJAMBU (128/192/256) and Grain-128AEADv2 Zero-NOT Boolean Circuits"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/tinyjambu-grain128aead-boolean-circuits"
+doi: "10.5281/zenodo.25145267"
